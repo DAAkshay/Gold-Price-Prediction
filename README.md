@@ -12,7 +12,7 @@ learning techniques. The results in this paper illustrate that one can guess the
 prediction model is very useful for many banks and investors to guess when to invest in the required 
 goods
 
-#Algorithms Used
+# Algorithms Used
 # 1. Logistic Regression 
 # 2. Heat Mapping
 # 3. Random Forest Regressor
