@@ -13,6 +13,6 @@ prediction model is very useful for many banks and investors to guess when to in
 goods
 
 #Algorithms Used
-#1. Logistic Regression 
-#2. Heat Mapping
-#3. Random Forest Regressor
+# 1. Logistic Regression 
+# 2. Heat Mapping
+# 3. Random Forest Regressor
